@@ -1,0 +1,16 @@
+service,url,packages_usd,directories,entry_usd_per_directory,best_usd_per_directory,delivery,subscription_option,notes
+SubmitWell,https://submitwell.com,35/59/99,50/100/200,0.7,0.5,6-7 business days,False,
+Submitator,https://submitator.com,29/49/79/149,30/60/100/all,0.97,0.79,24-48 hours,False,"self-serve, automated"
+SubmitStorm,https://submitstorm.com,49/99/179/299,50/100/150/200 (+50 with badges),0.98,0.49,7-14 days,False,maintainer of this comparison; screenshot and link per listing; DR before and after
+DirSubmit,https://submit.productcool.com,59/99/199,60/120/240,0.98,0.83,~7 days,False,automated
+BacklinkBot,https://backlinkbot.ai,99/167/357,100/200/300,0.99,0.84,not stated,False,public directory database
+SubmitSaaS,https://submitsaas.com,60/100/140,60/100/140,1.0,1.0,48 hours,False,automation plus human review
+StartupSubmit,https://startupsubmit.app,99/199/199,60/150/220,1.65,0.9,5-7 days,False,
+EasySubmits,https://easysubmits.com,59/109,20-30/40-65,2.46,1.68,5-7 days,False,entry and best are midpoints of ranges
+Listifying,https://listifying.com,49/99,20/40,2.45,2.45,under 7 business days,False,
+BoringLaunch,https://boringlaunch.com,149/249/549,50/100/50-60 premium,2.98,2.49,7 days,False,
+ListingBott,https://listingbott.com,299/499/999; 99 per month,100 (20 per month on subscription),2.99,2.99,~1 month,True,directory list private
+Smol Launch,https://smollaunch.com/launch-everywhere,99/149/199,30/60/100 live listings,3.3,1.99,rolling,False,counts live listings
+wesubmit,https://wesubmit.github.io/wesubmit,99/149/199,30/60/100,3.3,1.99,48 hours,False,
+GetMoreBacklinks,https://getmorebacklinks.org,379/579/779,100/200/200,3.79,2.9,14 working days,False,counts include paid platforms; new orders paused at check
+SubmitJuice,https://submitjuice.com,197/297/983,20/50/as needed,9.85,5.94,5-7 days,False,free list tier

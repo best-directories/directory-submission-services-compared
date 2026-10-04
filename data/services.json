@@ -1,0 +1,174 @@
+{
+ "title": "Directory submission services compared",
+ "checked": "2026-10-03",
+ "currency": "USD",
+ "maintainer": "SubmitStorm (https://submitstorm.com), listed below",
+ "license": "CC-BY-4.0",
+ "services": [
+  {
+   "service": "SubmitWell",
+   "url": "https://submitwell.com",
+   "packages_usd": "35/59/99",
+   "directories": "50/100/200",
+   "entry_usd_per_directory": 0.7,
+   "best_usd_per_directory": 0.5,
+   "delivery": "6-7 business days",
+   "subscription_option": false,
+   "notes": ""
+  },
+  {
+   "service": "Submitator",
+   "url": "https://submitator.com",
+   "packages_usd": "29/49/79/149",
+   "directories": "30/60/100/all",
+   "entry_usd_per_directory": 0.97,
+   "best_usd_per_directory": 0.79,
+   "delivery": "24-48 hours",
+   "subscription_option": false,
+   "notes": "self-serve, automated"
+  },
+  {
+   "service": "SubmitStorm",
+   "url": "https://submitstorm.com",
+   "packages_usd": "49/99/179/299",
+   "directories": "50/100/150/200 (+50 with badges)",
+   "entry_usd_per_directory": 0.98,
+   "best_usd_per_directory": 0.49,
+   "delivery": "7-14 days",
+   "subscription_option": false,
+   "notes": "maintainer of this comparison; screenshot and link per listing; DR before and after"
+  },
+  {
+   "service": "DirSubmit",
+   "url": "https://submit.productcool.com",
+   "packages_usd": "59/99/199",
+   "directories": "60/120/240",
+   "entry_usd_per_directory": 0.98,
+   "best_usd_per_directory": 0.83,
+   "delivery": "~7 days",
+   "subscription_option": false,
+   "notes": "automated"
+  },
+  {
+   "service": "BacklinkBot",
+   "url": "https://backlinkbot.ai",
+   "packages_usd": "99/167/357",
+   "directories": "100/200/300",
+   "entry_usd_per_directory": 0.99,
+   "best_usd_per_directory": 0.84,
+   "delivery": "not stated",
+   "subscription_option": false,
+   "notes": "public directory database"
+  },
+  {
+   "service": "SubmitSaaS",
+   "url": "https://submitsaas.com",
+   "packages_usd": "60/100/140",
+   "directories": "60/100/140",
+   "entry_usd_per_directory": 1.0,
+   "best_usd_per_directory": 1.0,
+   "delivery": "48 hours",
+   "subscription_option": false,
+   "notes": "automation plus human review"
+  },
+  {
+   "service": "StartupSubmit",
+   "url": "https://startupsubmit.app",
+   "packages_usd": "99/199/199",
+   "directories": "60/150/220",
+   "entry_usd_per_directory": 1.65,
+   "best_usd_per_directory": 0.9,
+   "delivery": "5-7 days",
+   "subscription_option": false,
+   "notes": ""
+  },
+  {
+   "service": "EasySubmits",
+   "url": "https://easysubmits.com",
+   "packages_usd": "59/109",
+   "directories": "20-30/40-65",
+   "entry_usd_per_directory": 2.46,
+   "best_usd_per_directory": 1.68,
+   "delivery": "5-7 days",
+   "subscription_option": false,
+   "notes": "entry and best are midpoints of ranges"
+  },
+  {
+   "service": "Listifying",
+   "url": "https://listifying.com",
+   "packages_usd": "49/99",
+   "directories": "20/40",
+   "entry_usd_per_directory": 2.45,
+   "best_usd_per_directory": 2.45,
+   "delivery": "under 7 business days",
+   "subscription_option": false,
+   "notes": ""
+  },
+  {
+   "service": "BoringLaunch",
+   "url": "https://boringlaunch.com",
+   "packages_usd": "149/249/549",
+   "directories": "50/100/50-60 premium",
+   "entry_usd_per_directory": 2.98,
+   "best_usd_per_directory": 2.49,
+   "delivery": "7 days",
+   "subscription_option": false,
+   "notes": ""
+  },
+  {
+   "service": "ListingBott",
+   "url": "https://listingbott.com",
+   "packages_usd": "299/499/999; 99 per month",
+   "directories": "100 (20 per month on subscription)",
+   "entry_usd_per_directory": 2.99,
+   "best_usd_per_directory": 2.99,
+   "delivery": "~1 month",
+   "subscription_option": true,
+   "notes": "directory list private"
+  },
+  {
+   "service": "Smol Launch",
+   "url": "https://smollaunch.com/launch-everywhere",
+   "packages_usd": "99/149/199",
+   "directories": "30/60/100 live listings",
+   "entry_usd_per_directory": 3.3,
+   "best_usd_per_directory": 1.99,
+   "delivery": "rolling",
+   "subscription_option": false,
+   "notes": "counts live listings"
+  },
+  {
+   "service": "wesubmit",
+   "url": "https://wesubmit.github.io/wesubmit",
+   "packages_usd": "99/149/199",
+   "directories": "30/60/100",
+   "entry_usd_per_directory": 3.3,
+   "best_usd_per_directory": 1.99,
+   "delivery": "48 hours",
+   "subscription_option": false,
+   "notes": ""
+  },
+  {
+   "service": "GetMoreBacklinks",
+   "url": "https://getmorebacklinks.org",
+   "packages_usd": "379/579/779",
+   "directories": "100/200/200",
+   "entry_usd_per_directory": 3.79,
+   "best_usd_per_directory": 2.9,
+   "delivery": "14 working days",
+   "subscription_option": false,
+   "notes": "counts include paid platforms; new orders paused at check"
+  },
+  {
+   "service": "SubmitJuice",
+   "url": "https://submitjuice.com",
+   "packages_usd": "197/297/983",
+   "directories": "20/50/as needed",
+   "entry_usd_per_directory": 9.85,
+   "best_usd_per_directory": 5.94,
+   "delivery": "5-7 days",
+   "subscription_option": false,
+   "notes": "free list tier"
+  }
+ ]
+}
