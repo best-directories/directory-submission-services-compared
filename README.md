@@ -5,12 +5,12 @@
 <h1 align="center">Directory Submission Services Compared (2026)</h1>
 
 <p align="center">
-  <b>15 done-for-you directory submission services side by side: price, cost per directory,<br>
+  <b>16 done-for-you directory submission services side by side: price, cost per directory,<br>
   delivery time and what you get. Taken from each service's public pages.</b>
 </p>
 
 <p align="center">
-  <img alt="15 services" src="https://img.shields.io/badge/services-15-38bdf8?style=for-the-badge&labelColor=0a0a0a">
+  <img alt="16 services" src="https://img.shields.io/badge/services-16-38bdf8?style=for-the-badge&labelColor=0a0a0a">
   <img alt="Checked October 3, 2026" src="https://img.shields.io/badge/checked-2026--10--03-fafafa?style=for-the-badge&labelColor=0a0a0a">
   <img alt="Data as CSV and JSON" src="https://img.shields.io/badge/data-CSV_%2B_JSON-a3a3a3?style=for-the-badge&labelColor=0a0a0a">
 </p>
@@ -47,6 +47,7 @@ Sorted by cost per directory at the entry package, lowest first.
 | [BacklinkBot](https://backlinkbot.ai) | $99 / $167 / $357 | 100+ / 200+ / 300+ | $0.99 | $0.84 | not stated | 1,287-directory public database |
 | [SubmitSaaS](https://submitsaas.com) | $60 / $100 / $140 | 60+ / 100+ / 140+ | $1.00 | $1.00 | 48 hours | Automation plus human review |
 | [StartupSubmit](https://startupsubmit.app) | $99 / $199 / $199 | 60+ / 150+ / 220+ | $1.65 | $0.90 | 5–7 days | Public "best startup directories" lists |
+| [Findly.tools Directory Submissions](https://findly.tools/directories/submit) | $59 / $99 / $139 | 30 / 60 / 100 | $1.97 | $1.39 | 2–3 / 3–5 / 5–7 business days | By hand, report with screenshots; refund if the delivery window is missed; 4 Premium listings included (checked 2026-12-03) |
 | [EasySubmits](https://easysubmits.com) | $59 / $109 (list alone $19) | 20–30 / 40–65 | ~$2–3 | ~$1.70 | 5–7 days | Picks from 248+ directories |
 | [Listifying](https://listifying.com) | $49 / $99 | 20 / 40+ | $2.45 | $2.45 | under 7 business days | Small packages |
 | [BoringLaunch](https://boringlaunch.com) | $149 / $249 / $549 | 50+ / 100+ / 50–60 premium | $2.98 | $2.49 | 7 days | Priority tier starts within 24 h |
@@ -68,6 +69,7 @@ DirSubmit         $0.98  ████▉
 BacklinkBot       $0.99  █████
 SubmitSaaS        $1.00  █████
 StartupSubmit     $1.65  ████████▎
+Findly.tools      $1.97  █████████▉
 Listifying        $2.45  ████████████▎
 BoringLaunch      $2.98  ██████████████▉
 ListingBott       $2.99  ███████████████
